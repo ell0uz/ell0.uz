@@ -1,8 +1,10 @@
-# Operating system files
-.DS_Store
-Thumbs.db
-Desktop.ini
+# Devenv
+.devenv*
+devenv.local.nix
+devenv.local.yaml
 
-# Editor temporary files
-*.swp
-*~
+# direnv
+.direnv
+
+# pre-commit
+.pre-commit-config.yaml
