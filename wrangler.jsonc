@@ -1,4 +1,10 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "ell0-uz"
+    "$schema": "node_modules/wrangler/config-schema.json",
+    "name": "ell0-uz",
+    "routes": [
+        {
+            "pattern": "ell0.uz",
+            "custom_domain": true
+        }
+    ],
 }
