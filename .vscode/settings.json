@@ -1,0 +1,16 @@
+{
+    "nix.enableLanguageServer": true,
+    "nix.serverPath": "nixd",
+    "nix.serverSettings": {
+        "nixd": {
+            "nixpkgs": {
+                "expr": "(import /home/ell/Projects/ell0.uz/.devenv/bootstrap/default.nix {\n  version = \"2.4.0\";\n  is_development_version = false;\n  require_version_match = false;\n  system = \"x86_64-linux\";\n  devenv_root = \"/home/ell/Projects/ell0.uz\";\n  devenv_lock = \"/home/ell/Projects/ell0.uz/devenv.lock\";\n  skip_local_src = false;\n  devenv_dotfile = \"/home/ell/Projects/ell0.uz/.devenv\";\n  devenv_dotfile_path = ./.devenv;\n  devenv_tmpdir = \"/tmp\";\n  devenv_runtime = \"/run/user/1000/devenv-6a25dcb\";\n  devenv_istesting = false;\n  devenv_direnvrc_latest_version = 2;\n  active_profiles = [\n  ];\n  cli_options = {\n  };\n  hostname = \"winpooter\";\n  username = \"ell\";\n  git_root = \"/home/ell/Projects/ell0.uz\";\n  secretspec = null;\n  devenv_inputs = {\n    git-hooks = {\n      url = \"github:cachix/git-hooks.nix\";\n    };\n    nixpkgs = {\n      url = \"github:cachix/devenv-nixpkgs/rolling\";\n    };\n  };\n  devenv_imports = [\n  ];\n  impure = false;\n  nixpkgs_config = {\n    allowUnfree = true;\n  };\n  lock_fingerprint = \"fc765ffae636a4fba1be6584996398c965ca35488031742f308a7c4ea2872a6a\";\n  devenv_state = null;\n}).pkgs"
+            },
+            "options": {
+                "devenv": {
+                    "expr": "(import /home/ell/Projects/ell0.uz/.devenv/bootstrap/default.nix {\n  version = \"2.4.0\";\n  is_development_version = false;\n  require_version_match = false;\n  system = \"x86_64-linux\";\n  devenv_root = \"/home/ell/Projects/ell0.uz\";\n  devenv_lock = \"/home/ell/Projects/ell0.uz/devenv.lock\";\n  skip_local_src = false;\n  devenv_dotfile = \"/home/ell/Projects/ell0.uz/.devenv\";\n  devenv_dotfile_path = ./.devenv;\n  devenv_tmpdir = \"/tmp\";\n  devenv_runtime = \"/run/user/1000/devenv-6a25dcb\";\n  devenv_istesting = false;\n  devenv_direnvrc_latest_version = 2;\n  active_profiles = [\n  ];\n  cli_options = {\n  };\n  hostname = \"winpooter\";\n  username = \"ell\";\n  git_root = \"/home/ell/Projects/ell0.uz\";\n  secretspec = null;\n  devenv_inputs = {\n    git-hooks = {\n      url = \"github:cachix/git-hooks.nix\";\n    };\n    nixpkgs = {\n      url = \"github:cachix/devenv-nixpkgs/rolling\";\n    };\n  };\n  devenv_imports = [\n  ];\n  impure = false;\n  nixpkgs_config = {\n    allowUnfree = true;\n  };\n  lock_fingerprint = \"fc765ffae636a4fba1be6584996398c965ca35488031742f308a7c4ea2872a6a\";\n  devenv_state = null;\n}).project.options"
+                }
+            }
+        }
+    }
+}
