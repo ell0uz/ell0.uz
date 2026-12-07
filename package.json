@@ -1,5 +1,6 @@
 {
   "name": "ell0.uz",
+  "packageManager": "pnpm@12.9.0",
   "type": "module",
   "version": "0.0.1",
   "engines": {
