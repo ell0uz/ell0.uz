@@ -1,6 +1,9 @@
 {
     "$schema": "node_modules/wrangler/config-schema.json",
     "name": "ell0-uz",
+    "build": {
+        "command": "pnpm build"
+    },
     "routes": [
         {
             "pattern": "ell0.uz",
