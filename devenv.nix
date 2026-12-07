@@ -3,7 +3,10 @@
     javascript = {
       enable = true;
       lsp.enable = true;
-      pnpm.enable = true;
+      pnpm = {
+        enable = true;
+        install.enable = true;
+      };
     };
     typescript = {
       enable = true;
